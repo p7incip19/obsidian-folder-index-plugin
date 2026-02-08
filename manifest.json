@@ -1,0 +1,10 @@
+{
+	"id": "folder-index-plugin",
+	"name": "Folder Index",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Allows binding _index.md files to folders, so clicking on a folder opens the index file instead of expanding it.",
+	"author": "OpenClaw Assistant",
+	"authorUrl": "",
+	"isDesktopOnly": false
+}

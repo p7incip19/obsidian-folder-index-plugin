@@ -1,0 +1,24 @@
+/* Add visual indicators for folders with index files */
+.nav-folder.folder-has-index > .nav-folder-title {
+  font-weight: 600;
+}
+
+.nav-folder.folder-has-index > .nav-folder-title-content {
+  position: relative;
+}
+
+.nav-folder.folder-has-index > .nav-folder-title-content::after {
+  content: " 📄";
+  margin-left: 4px;
+  font-size: 0.8em;
+}
+
+/* Style for the index file indicator */
+.folder-index-indicator {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: var(--interactive-accent);
+  border-radius: 50%;
+  margin-left: 5px;
+}
